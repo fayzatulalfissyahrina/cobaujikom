@@ -1,0 +1,11 @@
+.card {
+    height: 100%;
+    width: auto;
+    background-color: blueviolet;
+    border: 2px solid #000;
+}
+
+.card-header {
+    background-color: blueviolet;
+    color: white;
+}
